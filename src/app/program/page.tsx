@@ -455,19 +455,23 @@ export default function ProgramPage() {
           </div>
           <div className="mt-10">
             <iframe 
-              src="https://brandedlink.lifeaftermigraines.com/widget/booking/o8RG9H5cv38aWildtErv" 
+              src="https://calendly.com/damian-hellosubconscious/intro-session-30-min"
               style={{
                 width: '100%', 
                 border: 'none', 
                 minHeight: '800px',
                 height: 'auto'
               }} 
-              id="o8RG9H5cv38aWildtErv_1774759390955"
-              title="Schedule A Clarity Call"
+              title="Schedule an introduction with Damian"
               allowFullScreen
             />
           </div>
-          <script src="https://brandedlink.lifeaftermigraines.com/js/form_embed.js" type="text/javascript"></script>
+          <p className="mt-4 text-center text-slate-400">
+            Having trouble seeing the calendar?{' '}
+            <a className="underline" href="https://calendly.com/damian-hellosubconscious/intro-session-30-min">
+              Open the booking page
+            </a>
+          </p>
         </div>
       </section>
     </>
